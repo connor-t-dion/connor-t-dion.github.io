@@ -1,21 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Random Wikipedia</title>
-</head>
-<body>
-  <a href="#" id="random-link">Take me somewhere random</a>
-
-  <script>
-    const pages = ["Dog", "Cat", "Computer"];
-
-    document.getElementById("random-link").addEventListener("click", (e) => {
-      e.preventDefault();
-      const pick = pages[Math.floor(Math.random() * pages.length)];
-      window.location.href = "https://en.wikipedia.org/wiki/" + encodeURIComponent(pick);
-    });
-  </script>
-</body>
-</html>
+<script>
+  const pages = ["Dog", "Cat", "Computer"];
+  const pick = pages[Math.floor(Math.random() * pages.length)];
+  window.location.replace("https://en.wikipedia.org/wiki/" + encodeURIComponent(pick));
+</script>
